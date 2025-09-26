@@ -1,0 +1,13 @@
+import 'package:get/get.dart';
+
+import '../controllers/qr_scanner_controller.dart';
+
+class QrScannerBinding extends Bindings {
+  @override
+  void dependencies() {
+    Get.put<QrScannerController>(QrScannerController());
+    // Get.lazyPut<QrScannerController>(
+    //   () => QrScannerController(),
+    // );
+  }
+}
